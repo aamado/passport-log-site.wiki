@@ -49,8 +49,6 @@ warnings already are, so nothing is sent from a server.
 
 ## Reach
 
-**More languages.** Portuguese first.
-
 **An Apple Watch app**, for the current country and limit status at a glance.
 
 **An Android version.** Under consideration, not started.
